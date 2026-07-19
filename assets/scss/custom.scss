@@ -1,0 +1,11 @@
+// highlighted lines in code blocks (hl_lines)
+.chroma .hl {
+    display: block;
+    background: rgba(80, 160, 255, 0.13) !important;
+    box-shadow: inset 3px 0 0 #50a0ff;
+}
+
+[data-scheme="light"] .chroma .hl {
+    background: rgba(255, 200, 0, 0.25) !important;
+    box-shadow: inset 3px 0 0 #e6a700;
+}
